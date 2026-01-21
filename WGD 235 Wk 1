@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Week 1</title>
+<style></style>
+</head>
+<body>
+<h1>Animation & Transition Demonstrations</h1>
+<div id-"container">
+<div class="animations">
+AnimAtions seCTions wiLl go hEre
+</div>
+<div class="separator"></div>
+<div class="transitions">
+TraNsiton SecTiions will Go HEre
+</div>
+</div>
+<footer>Copyright 2018</footer>
+</body>
+</html>
